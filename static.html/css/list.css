@@ -1,0 +1,23 @@
+body {
+    color: green;
+    max-width: 800px;
+}
+
+h3, h2 {
+    color: blue;
+    border-bottom: 2px solid blueviolet;
+    }
+ul {
+    padding: 8px;
+    padding-left: 30px;
+}
+ol {
+       padding-left: 0;
+   
+}
+
+ol,li {
+    padding: 12px 0;
+    padding-left: 50px;
+    background-color: #f8f9fa;
+}

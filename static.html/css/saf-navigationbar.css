@@ -1,0 +1,52 @@
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: green;
+    overflow: hidden;
+}
+
+li{
+    float: left;
+}
+
+li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    text-decoration: none;
+ font-family: Arial,  sans-serif;
+ font-size: 12px;
+
+}
+
+li a:hover {
+    background-color: black;
+}
+
+nav {
+    display: flex;
+    justify-content: center; 
+    background-color: green;
+}
+
+.cars{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: blue;
+    border: 2px solid blue;
+}
+
+.fruits{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: red;
+    border: 2px solid white;
+}
